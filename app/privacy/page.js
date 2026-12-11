@@ -2,8 +2,8 @@ import Navigation from '../components/Navigation';
 import Footer from '../components/Footer';
 
 export const metadata = {
-  title: 'Privacy Policy - BlueMarg Global',
-  description: 'Read the privacy practices of BlueMarg Global LLP.',
+  title: 'Privacy Policy - BlueMarg Shipping',
+  description: 'Read the privacy practices of BlueMarg Shipping LLP.',
 };
 
 export default function PrivacyPage() {
@@ -16,13 +16,13 @@ export default function PrivacyPage() {
 
         <div className="space-y-6">
           <p>
-            At BlueMarg Global LLP, accessible from <a className="link" href="https://bluemargglobal.com">https://bluemargglobal.com</a>, one of our main priorities is the privacy of our visitors. This Privacy Policy outlines the types of information we collect, how we use it, and the rights you have concerning your personal data.
+            At BlueMarg Shipping LLP, accessible from <a className="link" href="https://bluemargglobal.com">https://bluemargglobal.com</a>, one of our main priorities is the privacy of our visitors. This Privacy Policy outlines the types of information we collect, how we use it, and the rights you have concerning your personal data.
           </p>
 
           <h2 className="text-2xl font-semibold">Who we are</h2>
           <p>
             Our website address is: <a className="link" href="https://bluemargglobal.com">https://bluemargglobal.com</a>.
-            BlueMarg Global LLP is an international export and trade solutions company based in India.
+            BlueMarg Shipping LLP is an international export and trade solutions company based in India.
           </p>
 
           <h2 className="text-2xl font-semibold">Cookies</h2>
@@ -50,7 +50,7 @@ export default function PrivacyPage() {
 
           <h2 className="text-2xl font-semibold">Contact Us</h2>
           <address className="not-italic">
-            BlueMarg Global LLP
+            BlueMarg Shipping LLP
             <br />
             Email: <a className="link" href="mailto:connect@bluemargglobal.com">connect@bluemargglobal.com</a>
             <br />
