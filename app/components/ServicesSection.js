@@ -3,35 +3,53 @@ import Image from 'next/image';
 const ServicesSection = () => {
   const services = [
     {
-      icon: "🚢",
-      title: "Stevedoring",
-      description: "Handling bulk iron ore & cargo discharge with optimized manpower & equipment, reducing vessel idle time.",
-      image: "/bend.png"
+      icon: "🚆",
+      title: "Domestic Rail Logistics",
+      description: "Containerised rail cargo movement across India.",
+      image: "/services/domestic-rail.jpg"
     },
     {
-      icon: "⚓",
-      title: "Vessel Chartering",
-      description: "Arranging Capesize, Supramax & Panamax vessels at competitive rates, ensuring timely movement.",
-      image: "/2.jpg"
+      icon: "🔀",
+      title: "Multimodal Transportation",
+      description: "Coordinated road, rail and ocean connectivity.",
+      image: "/services/multimodal.jpg"
+    },
+    {
+      icon: "🚢",
+      title: "International Freight Forwarding",
+      description: "Ocean freight, shipping line coordination and bookings.",
+      image: "/services/freight-forwarding.jpg"
+    },
+    {
+      icon: "🚛",
+      title: "First & Last Mile Connectivity",
+      description: "Factory, warehouse, terminal and port transportation.",
+      image: "/services/first-last-mile.jpg"
+    },
+    {
+      icon: "📦",
+      title: "Container & Inland Logistics",
+      description: "Container sourcing, positioning and empty management.",
+      image: "/services/container-inland.jpg"
+    },
+    {
+      icon: "🌾",
+      title: "Commodity & Bulk Cargo Logistics",
+      description: "Agricultural, food, mineral and industrial cargo.",
+      image: "/services/commodity-bulk.jpg"
     },
     {
       icon: "📋",
-      title: "CHA Services",
-      description: "Seamless customs clearance, accurate documentation, proactive coordination.",
-      image: "/cha.png"
+      title: "Integrated EXIM Solutions",
+      description: "Documentation and authorised customs broker coordination.",
+      image: null
     },
     {
-      icon: "🚂",
-      title: "Rail Linkage",
-      description: "Dedicated rail rakes + last-mile trucking from ports to steel plants (e.g., JSW) for on-time delivery.",
-      image: "/train.jpg"
+      icon: "🧭",
+      title: "Supply Chain Management",
+      description: "Route planning, consolidation and shipment coordination.",
+      image: null
     },
-    // {
-    //   icon: "🌍",
-    //   title: "Trade & Exports",
-    //   description: "End-to-end export solutions for dry bulk cargo including minerals, agricultural products, and fertilizers to global markets.",
-    //   image: "/5.jpg"
-    // }
   ];
 
   return (
@@ -43,13 +61,11 @@ const ServicesSection = () => {
           <div className="divider w-24 mx-auto"></div>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {services.map((service, index) => (
             <div
               key={index}
-              className={`relative group card bg-base-100 shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl rounded-xl h-64 ${
-                index === 3 ? 'md:col-start-1 md:col-end-3 lg:col-start-2 lg:col-end-3' : ''
-              }`}
+              className={`relative group card bg-base-100 shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl rounded-xl h-64 ${service.image ? '' : 'bg-gradient-to-br from-primary to-sky-700'}`}
             >
               {/* Background image */}
               {service.image && (
@@ -77,6 +93,9 @@ const ServicesSection = () => {
             </div>
           ))}
         </div>
+        <p className="text-center text-sm text-base-content/60 mt-8">
+          Customs clearance, stevedoring and chartering may be coordinated through authorised partners where required.
+        </p>
       </div>
     </section>
   );

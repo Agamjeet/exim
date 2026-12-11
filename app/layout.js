@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: "BlueMarg Shipping - Smarter Logistics for a Connected World",
-  description: "Pioneering Bulk Dry Cargo Shipments — From Mines to Markets. 14+ years of Navy & Port Operations experience.",
+  description: "Connecting India. Enabling Global Trade. Integrated logistics and supply chain solutions across road, rail and ocean.",
 };
 
 export default function RootLayout({ children }) {

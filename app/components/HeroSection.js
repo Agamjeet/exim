@@ -135,7 +135,7 @@ const HeroSection = () => {
           
           {/* Tagline with large bottom margin for spacing */}
           <h2 className="text-lg md:text-3xl font-semibold text-white" style={{ marginBottom: '15vw' }}>
-          Delivering Global Trade, Seamlessly
+          Connecting India. Enabling Global Trade.
           </h2>
           
           {/* Call-to-Action Buttons with responsive layout */}
@@ -160,7 +160,7 @@ const HeroSection = () => {
           {/* Pioneering Line - Company's core value proposition */}
           {/* <p className="text-lg md:text-xl font-bold text-white mt-30" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.7)' }}> */}
           <p className="text-lg md:text-xl font-bold text-white" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.7)', marginTop: '3rem' }}>
-            Pioneering Bulk & Container Cargo Logistics Across Oceans
+            Integrated Logistics & Supply Chain Solutions Across Road, Rail and Ocean
           </p>
           
           {/* Quote line underneath pioneering line - static tagline */}

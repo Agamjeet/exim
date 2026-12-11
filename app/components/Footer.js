@@ -43,10 +43,10 @@ const Footer = () => {
           <div>
             <h3 className="footer-title">Services</h3>
             <ul className="space-y-2">
-              <li><a onClick={() => scrollToSection('services')} className="link link-hover">Stevedoring</a></li>
-              <li><a onClick={() => scrollToSection('services')} className="link link-hover">Vessel Chartering</a></li>
-              <li><a onClick={() => scrollToSection('services')} className="link link-hover">CHA Services</a></li>
-              <li><a onClick={() => scrollToSection('services')} className="link link-hover">Rail Linkage</a></li>
+              <li><a onClick={() => scrollToSection('services')} className="link link-hover">Domestic Rail Logistics</a></li>
+              <li><a onClick={() => scrollToSection('services')} className="link link-hover">Multimodal Transportation</a></li>
+              <li><a onClick={() => scrollToSection('services')} className="link link-hover">International Freight Forwarding</a></li>
+              <li><a onClick={() => scrollToSection('services')} className="link link-hover">Integrated EXIM Solutions</a></li>
             </ul>
           </div>
 
