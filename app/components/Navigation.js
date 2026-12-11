@@ -58,14 +58,20 @@ const Navigation = () => {
 
           {/* Logo - takes available space */}
           <div className="flex items-center ml-2 sm:ml-4 flex-1 min-w-0">
-            <Image
-              src="/nav3.png"
-              alt="BlueMarg Global Navigation"
-              width={200}
-              height={80}
-              className="h-12 sm:h-14 md:h-16 w-auto max-w-full"
-              priority
-            />
+            <div className="relative h-12 sm:h-14 md:h-16 aspect-[3.5] max-w-full shrink-0 [container-type:inline-size]">
+              <Image
+                src="/nav3.png"
+                alt="BlueMarg Shipping Navigation"
+                fill
+                sizes="200px"
+                className="object-contain"
+                priority
+              />
+              <span aria-hidden="true" className="absolute left-[29.3%] top-[52.5%] h-[32.5%] w-[70%] bg-white" />
+              <span aria-hidden="true" className="absolute left-[43.3%] top-[68%] -translate-y-1/2 whitespace-nowrap font-bold tracking-[0.28cqw] text-[#438b51] text-[6.3cqw]">
+                SHIPPING LLP
+              </span>
+            </div>
           </div>
         </div>
 

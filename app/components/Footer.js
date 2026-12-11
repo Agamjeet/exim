@@ -26,7 +26,7 @@ const Footer = () => {
           <div>
             <div className="flex items-center gap-3 mb-3">
               <span className="text-2xl">🌐</span>
-              <span className="font-bold text-lg">BlueMarg Global</span>
+              <span className="font-bold text-lg">BlueMarg Shipping</span>
             </div>
             <p className="text-sm opacity-70">Smarter Logistics for a Connected World</p>
           </div>
@@ -65,7 +65,7 @@ const Footer = () => {
         <div className="divider"></div>
 
         <div className="flex flex-col md:flex-row justify-between items-center gap-3 pb-6">
-          <p className="text-sm">© 2025 BlueMarg Global. All rights reserved.</p>
+          <p className="text-sm">© 2026 BlueMarg Shipping. All rights reserved.</p>
           <div className="flex items-center gap-4">
             {/* <a className="btn btn-sm btn-outline">LinkedIn</a>
             <a className="btn btn-sm btn-outline">X</a> */}

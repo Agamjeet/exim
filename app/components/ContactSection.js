@@ -57,7 +57,7 @@ const ContactSection = () => {
               <div className="card-body space-y-4">
                 <h3 className="card-title text-2xl">Get in Touch</h3>
                 <p className="text-base-content/80 leading-relaxed">
-                  At BlueMarg Global LLP, we are dedicated to facilitating seamless international business and trade.
+                  At BlueMarg Shipping LLP, we are dedicated to facilitating seamless international business and trade.
                   If you have any inquiries or would like to discuss potential collaboration opportunities, our team is here to assist you with
                   personalised, end‑to‑end solutions.
                 </p>
