@@ -42,13 +42,13 @@ const ServicesSection = () => {
       icon: "📋",
       title: "Integrated EXIM Solutions",
       description: "Documentation and authorised customs broker coordination.",
-      image: null
+      image: "/services/integrated-exim.jpg"
     },
     {
       icon: "🧭",
       title: "Supply Chain Management",
       description: "Route planning, consolidation and shipment coordination.",
-      image: null
+      image: "/services/supply-chain.jpg"
     },
   ];
 

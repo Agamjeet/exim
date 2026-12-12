@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "BlueMarg Shipping - Smarter Logistics for a Connected World",
+  title: "Bluemarg Shipping - Smarter Logistics for a Connected World",
   description: "Connecting India. Enabling Global Trade. Integrated logistics and supply chain solutions across road, rail and ocean.",
 };
 

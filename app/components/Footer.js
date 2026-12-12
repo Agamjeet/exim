@@ -1,5 +1,7 @@
 'use client';
 
+import Image from 'next/image';
+
 const Footer = () => {
   const scrollToSection = (sectionId) => {
     document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
@@ -24,9 +26,14 @@ const Footer = () => {
       <div className="max-w-6xl mx-auto w-full px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
-            <div className="flex items-center gap-3 mb-3">
-              <span className="text-2xl">🌐</span>
-              <span className="font-bold text-lg">BlueMarg Shipping</span>
+            <div className="relative h-16 w-[260px] mb-3">
+              <Image
+                src="/bluemarg-logo.jpg"
+                alt="Bluemarg Shipping"
+                fill
+                sizes="260px"
+                className="object-contain object-left"
+              />
             </div>
             <p className="text-sm opacity-70">Smarter Logistics for a Connected World</p>
           </div>
@@ -65,7 +72,7 @@ const Footer = () => {
         <div className="divider"></div>
 
         <div className="flex flex-col md:flex-row justify-between items-center gap-3 pb-6">
-          <p className="text-sm">© 2026 BlueMarg Shipping. All rights reserved.</p>
+          <p className="text-sm">© 2026 Bluemarg Shipping. All rights reserved.</p>
           <div className="flex items-center gap-4">
             {/* <a className="btn btn-sm btn-outline">LinkedIn</a>
             <a className="btn btn-sm btn-outline">X</a> */}

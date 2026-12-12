@@ -11,7 +11,7 @@ const AboutSection = () => {
           <div>
             <h3 className="text-2xl font-semibold mb-6 text-primary">Who We Are</h3>
             <p className="text-lg leading-relaxed mb-4">
-              BlueMarg Shipping LLP is a trusted partner in international trade and logistics. We focus on 
+              Bluemarg Shipping LLP is a trusted partner in international trade and logistics. We focus on 
               <span className="font-semibold"> dry‑bulk cargo</span>: minerals, agricultural products,
               and fertilisers delivering end‑to‑end movement from mines and farms to ports and plants.
             </p>

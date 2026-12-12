@@ -130,7 +130,7 @@ const HeroSection = () => {
         <div className="max-w-4xl">
           {/* Main Company Title - Large, bold, white text */}
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-5">
-            BlueMarg Shipping
+            Bluemarg Shipping
           </h1>
           
           {/* Tagline with large bottom margin for spacing */}

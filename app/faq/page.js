@@ -8,7 +8,7 @@ import { useEffect } from 'react';
 export default function FAQPage() {
   useEffect(() => {
     // Update page title
-    document.title = "FAQ - BlueMarg Shipping";
+    document.title = "FAQ - Bluemarg Shipping";
   }, []);
 
   return (

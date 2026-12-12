@@ -12,7 +12,7 @@ const FAQSection = () => {
   };
   const faqs = [
     {
-      question: "\u2002 What products does BlueMarg Shipping LLP export?",
+      question: "\u2002 What products does Bluemarg Shipping LLP export?",
       answer: "We specialize in bulk dry cargo shipments including iron ore, coal, and other minerals from mines to markets worldwide."
     },
     {
@@ -24,7 +24,7 @@ const FAQSection = () => {
       answer: "Yes, we offer complete logistics solutions including stevedoring, vessel chartering, customs clearance, rail linkage, and last-mile delivery to your facility."
     },
     {
-      question: "\u2002 Can BlueMarg Shipping arrange third‑party inspections and certifications?",
+      question: "\u2002 Can Bluemarg Shipping arrange third‑party inspections and certifications?",
       answer: "Absolutely. We coordinate with certified inspection agencies and ensure all necessary certifications are obtained for your cargo shipments."
     },
     {
@@ -32,7 +32,7 @@ const FAQSection = () => {
       answer: "MOQs vary by product category, but we remain flexible for pilot orders. Contact us with your requirements, and we'll structure a solution that fits your volume and budget."
     },
     {
-      question: "\u2002 How does BlueMarg Shipping ensure product quality and safety?",
+      question: "\u2002 How does Bluemarg Shipping ensure product quality and safety?",
       answer: "We implement multi‑stage quality checks—at the source, during processing, and pre‑shipment—backed by lab testing and full traceability throughout the supply chain."
     },
     {
