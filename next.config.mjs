@@ -8,6 +8,12 @@ const nextConfig = {
         destination: "https://bluemargshipping.com/:path*",
         permanent: true,
       },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.bluemargglobal.com" }],
+        destination: "https://bluemargshipping.com/:path*",
+        permanent: true,
+      },
     ];
   },
 };
