@@ -38,18 +38,6 @@ const ServicesSection = () => {
       description: "Agricultural, food, mineral and industrial cargo.",
       image: "/services/commodity-bulk.jpg"
     },
-    {
-      icon: "📋",
-      title: "Integrated EXIM Solutions",
-      description: "Documentation and authorised customs broker coordination.",
-      image: "/services/integrated-exim.jpg"
-    },
-    {
-      icon: "🧭",
-      title: "Supply Chain Management",
-      description: "Route planning, consolidation and shipment coordination.",
-      image: "/services/supply-chain.jpg"
-    },
   ];
 
   return (
@@ -61,7 +49,7 @@ const ServicesSection = () => {
           <div className="divider w-24 mx-auto"></div>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
             <div
               key={index}
