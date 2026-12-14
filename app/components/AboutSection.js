@@ -1,3 +1,26 @@
+const highlights = [
+  {
+    title: 'Single-Point Coordination',
+    description: 'One dedicated logistics partner from origin to destination.',
+    tone: 'alert-info',
+  },
+  {
+    title: 'Cost Optimisation',
+    description: 'Efficient transport planning through integrated road and rail networks.',
+    tone: 'alert-success',
+  },
+  {
+    title: 'Multimodal Connectivity',
+    description: 'Connecting manufacturing hubs, inland terminals and international seaports.',
+    tone: 'alert-warning',
+  },
+  {
+    title: 'Cargo Visibility',
+    description: 'Shipment monitoring, milestone updates and transparent communication.',
+    tone: 'bg-base-100 text-base-content border border-base-300',
+  },
+];
+
 const AboutSection = () => {
   return (
     <section id="about" className="py-20 bg-base-100">
@@ -7,101 +30,30 @@ const AboutSection = () => {
           <div className="divider w-24 mx-auto"></div>
         </div>
         
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 items-start">
           <div>
-            <h3 className="text-2xl font-semibold mb-6 text-primary">Who We Are</h3>
+            <h3 className="text-2xl font-semibold mb-6 text-primary">Connecting India to Global Markets</h3>
             <p className="text-lg leading-relaxed mb-4">
-              Bluemarg Shipping LLP is a trusted partner in international trade and logistics. We focus on 
-              <span className="font-semibold"> dry‑bulk cargo</span>: minerals, agricultural products,
-              and fertilisers delivering end‑to‑end movement from mines and farms to ports and plants.
+              Bluemarg Shipping LLP is an integrated logistics and international freight solutions company providing domestic multimodal transportation, containerised rail logistics, freight forwarding and international shipping services.
             </p>
-            <p className="text-lg leading-relaxed mb-6">
-              Our team brings strong, diverse experience across <span className="font-semibold">global markets</span>, end‑to‑end sourcing,
-              logistics management and international compliance. Backed by <span className="font-semibold">14+ years of leadership experience in the Navy and port operations</span>,
-              we combine ethical sourcing, sustainable practices and tech‑enabled operations to keep your
-              business agile, scalable and competitive.
+            <p className="text-lg leading-relaxed mb-4">
+              We connect production centres, industrial hubs, inland container depots and seaports through coordinated road, rail and maritime transportation, supporting businesses across domestic and international markets.
             </p>
-
-            <div className="space-y-4">
-              <div className="flex items-start gap-3">
-                <div className="badge badge-primary badge-lg">✓</div>
-                <div>
-                  <h4 className="font-semibold">Global Markets & Sourcing</h4>
-                  <p className="text-sm text-base-content/70">Reliable supply with vetted producers and partners</p>
-                </div>
-              </div>
-              <div className="flex items-start gap-3">
-                <div className="badge badge-primary badge-lg">✓</div>
-                <div>
-                  <h4 className="font-semibold">Compliance & Logistics Management</h4>
-                  <p className="text-sm text-base-content/70">Documentation, certifications and multi‑modal movement</p>
-                </div>
-              </div>
-              <div className="flex items-start gap-3">
-                <div className="badge badge-primary badge-lg">✓</div>
-                <div>
-                  <h4 className="font-semibold">Ethical & Sustainable Practices</h4>
-                  <p className="text-sm text-base-content/70">Transparent sourcing with measurable quality controls</p>
-                </div>
-              </div>
-              <div className="flex items-start gap-3">
-                <div className="badge badge-primary badge-lg">✓</div>
-                <div>
-                  <h4 className="font-semibold">Tech‑Enabled, Client‑First Support</h4>
-                  <p className="text-sm text-base-content/70">Personalised assistance and real‑time coordination</p>
-                </div>
-              </div>
-            </div>
+            <p className="text-lg leading-relaxed">
+              Our approach combines cost-efficient transportation, operational coordination and supply chain visibility to simplify cargo movement from origin to destination. From first-mile pickup and railway transportation to customs clearance coordination and ocean freight, we provide logistics solutions tailored to individual business requirements.
+            </p>
           </div>
           
           <div className="card bg-base-200 shadow-xl">
-            <div className="card-body">
-              <h3 className="card-title text-primary mb-4">Capabilities Snapshot</h3>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div className="stat bg-base-100 rounded-lg shadow p-6 text-center">
-                  <div className="stat-title text-sm">Experience</div>
-                  <div className="stat-value text-primary text-2xl font-bold">14+ yrs</div>
-                  <div className="stat-desc text-sm">Leadership & operations</div>
+            <div className="card-body space-y-3">
+              {highlights.map((item) => (
+                <div key={item.title} className={`alert ${item.tone} items-start`}>
+                  <div>
+                    <h4 className="font-semibold">{item.title}</h4>
+                    <p className="text-sm opacity-90">{item.description}</p>
+                  </div>
                 </div>
-                <div className="stat bg-base-100 rounded-lg shadow p-6 text-center">
-                  <div className="stat-title text-sm">Turnaround</div>
-                  <div className="stat-value text-primary text-2xl font-bold">48 hrs</div>
-                  <div className="stat-desc text-sm">Discharge & evacuation</div>
-                </div>
-                <div className="stat bg-base-100 rounded-lg shadow p-6 text-center">
-                  <div className="stat-title text-sm">Partners</div>
-                  <div className="stat-value text-primary text-2xl font-bold">30+</div>
-                  <div className="stat-desc text-sm">Sourcing & logistics</div>
-                </div>
-                <div className="stat bg-base-100 rounded-lg shadow p-6 text-center">
-                  <div className="stat-title text-sm">Traceability</div>
-                  <div className="stat-value text-primary text-2xl font-bold">100%</div>
-                  <div className="stat-desc text-sm">Docs & certifications</div>
-                </div>
-              </div>
-
-              <div className="mt-6 grid sm:grid-cols-2 gap-3">
-                <div className="alert alert-info">
-                  <span className="text-xs sm:text-sm md:text-base">Single‑window operations with measurable KPIs.</span>
-                </div>
-                <div className="alert alert-success">
-                  <span className="text-xs sm:text-sm md:text-base">Compliance‑ready documentation & third‑party inspection.</span>
-                </div>
-                <div className="alert alert-warning">
-                  <span className="text-xs sm:text-sm md:text-base">Multi‑modal connectivity: port, rail and last‑mile.</span>
-                </div>
-                <div className="alert alert-primary">
-                  <span className="text-xs sm:text-sm md:text-base">Tech‑enabled tracking and proactive updates.</span>
-                </div>
-              </div>
-
-              <div className="mt-8">
-                <div className="divider m-0 opacity-40"></div>
-                <p className="mt-3 text-[11px] leading-relaxed text-base-content/60 text-center">
-                  * Terms and conditions apply. KPIs are indicative and may vary based on port conditions, weather,
-                  berth availability, customs clearance, and client readiness.
-                </p>
-              </div>
+              ))}
             </div>
           </div>
         </div>

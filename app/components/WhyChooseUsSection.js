@@ -21,8 +21,8 @@ const WhyChooseUsSection = () => {
     },
     {
       icon: "⚡",
-      title: "Guaranteed KPIs",
-      description: "48 hrs* discharge & evacuation"
+      title: "End-to-End Coordination",
+      description: "From origin to destination"
     }
   ];
 
