@@ -14,6 +14,10 @@ const geistMono = Geist_Mono({
 export const metadata = {
   title: "Bluemarg Shipping - Smarter Logistics for a Connected World",
   description: "Connecting India. Enabling Global Trade. Integrated logistics and supply chain solutions across road, rail and ocean.",
+  icons: {
+    icon: [{ url: "/icon.png", type: "image/png" }],
+    apple: [{ url: "/apple-icon.png" }],
+  },
 };
 
 export default function RootLayout({ children }) {
