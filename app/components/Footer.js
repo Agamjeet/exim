@@ -60,7 +60,7 @@ const Footer = () => {
           <div>
             <h3 className="footer-title">Contact</h3>
             <ul className="space-y-2">
-              <li>New Delhi, India</li>
+              <li>Model Town, Karnal, Haryana, 132001</li>
               <li>+91 97299 13232</li>
               {/* <li></li> */}
               

@@ -52,6 +52,8 @@ export default function PrivacyPage() {
           <address className="not-italic">
             Bluemarg Shipping LLP
             <br />
+            Model Town, Karnal, Haryana, 132001
+            <br />
             Email: <a className="link" href="mailto:connect@bluemargglobal.com">connect@bluemargglobal.com</a>
             <br />
             Website: <a className="link" href="https://bluemargglobal.com">https://bluemargglobal.com</a>
