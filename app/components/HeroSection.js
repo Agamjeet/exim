@@ -101,9 +101,9 @@ const HeroSection = () => {
   };
 
   return (
-    <section id="home" className="hero min-h-screen relative">
+    <section id="home" className="hero min-h-screen relative overflow-hidden">
       {/* Background Image with Blue Gradient Overlay */}
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 overflow-hidden">
         {/* Main background image - cycling through different images */}
         <Image
           ref={imageRef}

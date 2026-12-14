@@ -1,7 +1,7 @@
 'use client';
 
-import Image from 'next/image';
 import { useState, useEffect } from 'react';
+import BrandLogo from './BrandLogo';
 
 const Navigation = () => {
   const [isVisible, setIsVisible] = useState(true);
@@ -37,8 +37,8 @@ const Navigation = () => {
   }, [lastScrollY]);
 
   return (
-    <div className={`navbar bg-base-100 text-primary shadow-lg sticky top-0 z-50 h-20 transition-transform duration-300 ${isVisible ? 'translate-y-0' : '-translate-y-full'}`}>
-      <div className="flex items-center justify-between w-full">
+    <div className={`navbar bg-base-100 text-primary shadow-lg sticky top-0 z-50 h-20 overflow-x-hidden transition-transform duration-300 ${isVisible ? 'translate-y-0' : '-translate-y-full'}`}>
+      <div className="flex items-center justify-between w-full min-w-0">
         {/* Left side - Hamburger + Logo */}
         <div className="flex items-center flex-1 min-w-0">
           <div className="dropdown">
@@ -58,16 +58,11 @@ const Navigation = () => {
 
           {/* Logo - takes available space */}
           <div className="flex items-center ml-2 sm:ml-4 flex-1 min-w-0">
-            <div className="relative h-12 sm:h-14 md:h-16 w-[220px] sm:w-[280px] md:w-[340px] max-w-full shrink-0">
-              <Image
-                src="/bluemarg-logo.jpg"
-                alt="Bluemarg Shipping"
-                fill
-                sizes="(max-width: 640px) 200px, (max-width: 768px) 260px, 320px"
-                className="object-contain object-left"
-                priority
-              />
-            </div>
+            <BrandLogo
+              className="h-12 sm:h-14 md:h-16 w-[240px] sm:w-[300px] md:w-[360px] max-w-full min-w-0"
+              sizes="(max-width: 640px) 240px, (max-width: 768px) 300px, 360px"
+              priority
+            />
           </div>
         </div>
 

@@ -1,3 +1,35 @@
+import Image from 'next/image';
+
+const snapshotCards = [
+  {
+    src: '/about/navy-experience.jpg',
+    alt: '14 Years Navy Experience — Leadership, Operations & Logistics',
+  },
+  {
+    src: '/about/multimodal.jpg',
+    alt: 'Multimodal Connectivity — Road, Rail, Ocean',
+  },
+  {
+    src: '/about/exim.jpg',
+    alt: '360° Integrated EXIM Solutions',
+  },
+];
+
+const bullets = [
+  {
+    title: 'Global Markets & Sourcing',
+    description: 'Reliable supply with vetted producers and partners',
+  },
+  {
+    title: 'Compliance & Logistics Management',
+    description: 'Documentation, certifications and multimodal movement',
+  },
+  {
+    title: 'Ethical & Sustainable Practices',
+    description: 'Responsible sourcing and operational excellence',
+  },
+];
+
 const highlights = [
   {
     title: 'Single-Point Coordination',
@@ -32,20 +64,42 @@ const AboutSection = () => {
         
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           <div>
-            <h3 className="text-2xl font-semibold mb-6 text-primary">Connecting India to Global Markets</h3>
             <p className="text-lg leading-relaxed mb-4">
-              Bluemarg Shipping LLP is an integrated logistics and international freight solutions company providing domestic multimodal transportation, containerised rail logistics, freight forwarding and international shipping services.
+              Bluemarg Shipping is a trusted partner in international trade and logistics. We focus on dry-bulk cargo — minerals, agricultural commodities, and fertilisers — delivering end-to-end movement from origin to ports and global markets.
             </p>
-            <p className="text-lg leading-relaxed mb-4">
-              We connect production centres, industrial hubs, inland container depots and seaports through coordinated road, rail and maritime transportation, supporting businesses across domestic and international markets.
+            <p className="text-lg leading-relaxed mb-6">
+              Backed by <span className="font-semibold">14 years of Navy experience</span> in operations and logistics, we combine discipline, reliability and a solutions-driven approach to build efficient, compliant and sustainable supply chains for our partners.
             </p>
-            <p className="text-lg leading-relaxed">
-              Our approach combines cost-efficient transportation, operational coordination and supply chain visibility to simplify cargo movement from origin to destination. From first-mile pickup and railway transportation to customs clearance coordination and ocean freight, we provide logistics solutions tailored to individual business requirements.
-            </p>
+
+            <div className="space-y-4">
+              {bullets.map((item) => (
+                <div key={item.title} className="flex items-start gap-3">
+                  <div className="badge badge-primary badge-lg">✓</div>
+                  <div>
+                    <h4 className="font-semibold">{item.title}</h4>
+                    <p className="text-sm text-base-content/70">{item.description}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
           
-          <div className="card bg-base-200 shadow-xl">
-            <div className="card-body space-y-3">
+          <div className="lg:-mt-10">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 items-start">
+              {snapshotCards.map((card) => (
+                <div key={card.src} className="relative aspect-[197/318] -mt-2 sm:mt-0">
+                  <Image
+                    src={card.src}
+                    alt={card.alt}
+                    fill
+                    sizes="(max-width: 640px) 80vw, 180px"
+                    className="object-contain object-top"
+                  />
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-6 space-y-3">
               {highlights.map((item) => (
                 <div key={item.title} className={`alert ${item.tone} items-start`}>
                   <div>

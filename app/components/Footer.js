@@ -1,6 +1,6 @@
 'use client';
 
-import Image from 'next/image';
+import BrandLogo from './BrandLogo';
 
 const Footer = () => {
   const scrollToSection = (sectionId) => {
@@ -26,15 +26,7 @@ const Footer = () => {
       <div className="max-w-6xl mx-auto w-full px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
-            <div className="relative h-16 w-[260px] mb-3">
-              <Image
-                src="/bluemarg-logo.jpg"
-                alt="Bluemarg Shipping"
-                fill
-                sizes="260px"
-                className="object-contain object-left"
-              />
-            </div>
+            <BrandLogo className="h-16 w-[280px] mb-3" sizes="280px" />
             <p className="text-sm opacity-70">Smarter Logistics for a Connected World</p>
           </div>
 
