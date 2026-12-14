@@ -7,12 +7,12 @@ import { gsap } from 'gsap';
 // Data for cycling images and taglines - 2 images only
 const heroData = [
   {
-    image: "/ship2.png",
+    image: "/new ship 1.jpeg",
     tagline: "From Mines to Markets",
     alt: "Port Operations"
   },
   {
-    image: "/trans.jpg",
+    image: "/new ship 2.jpeg",
     tagline: "Connecting Continents",
     alt: "Global Shipping"
   }
