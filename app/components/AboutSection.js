@@ -2,15 +2,15 @@ import Image from 'next/image';
 
 const snapshotCards = [
   {
-    src: '/about/navy-experience.jpg',
+    src: '/about/navy-experience.png',
     alt: '14 Years Navy Experience — Leadership, Operations & Logistics',
   },
   {
-    src: '/about/multimodal.jpg',
+    src: '/about/multimodal.png',
     alt: 'Multimodal Connectivity — Road, Rail, Ocean',
   },
   {
-    src: '/about/exim.jpg',
+    src: '/about/exim.png',
     alt: '360° Integrated EXIM Solutions',
   },
 ];
@@ -87,12 +87,13 @@ const AboutSection = () => {
           <div className="lg:-mt-10">
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 items-start">
               {snapshotCards.map((card) => (
-                <div key={card.src} className="relative aspect-[197/318] -mt-2 sm:mt-0">
+                <div key={card.src} className="relative mx-auto aspect-[197/318] w-full max-w-[197px] -mt-2 sm:mt-0">
                   <Image
                     src={card.src}
                     alt={card.alt}
                     fill
-                    sizes="(max-width: 640px) 80vw, 180px"
+                    sizes="197px"
+                    quality={95}
                     className="object-contain object-top"
                   />
                 </div>

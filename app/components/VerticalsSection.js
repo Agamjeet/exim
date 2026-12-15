@@ -27,7 +27,9 @@ const VerticalsSection = () => {
                 <h3 className="card-title text-primary uppercase">{v.title}</h3>
                 <p className="text-base-content/80">{v.flow}</p>
                 <div className="card-actions mt-4">
-                  <div className="badge badge-primary badge-lg">{v.quotation}</div>
+                  <div className="inline-flex max-w-full whitespace-normal text-center leading-snug bg-primary text-primary-content rounded-full px-4 py-2 text-sm font-medium">
+                    {v.quotation}
+                  </div>
                 </div>
               </div>
             </div>

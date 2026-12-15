@@ -104,23 +104,29 @@ const HeroSection = () => {
     <section id="home" className="hero min-h-screen relative overflow-hidden">
       {/* Background Image with Blue Gradient Overlay */}
       <div className="absolute inset-0 overflow-hidden">
-        {/* Main background image - cycling through different images */}
-        <Image
-          ref={imageRef}
-          src={heroData[currentIndex].image}
-          alt={heroData[currentIndex].alt}
-          fill
-          className="object-cover"
-          priority={currentIndex === 0}
-        />
-        {/* Next image for crossfade effect */}
-        <Image
-          ref={nextImageRef}
-          src={heroData[(currentIndex + 1) % heroData.length].image}
-          alt={heroData[(currentIndex + 1) % heroData.length].alt}
-          fill
-          className="object-cover opacity-0"
-        />
+        <div className="absolute inset-0">
+          {/* Main background image - cycling through different images */}
+          <Image
+            ref={imageRef}
+            src={heroData[currentIndex].image}
+            alt={heroData[currentIndex].alt}
+            fill
+            sizes="(max-width: 768px) 200vw, 100vw"
+            quality={90}
+            className="object-cover"
+            priority={currentIndex === 0}
+          />
+          {/* Next image for crossfade effect */}
+          <Image
+            ref={nextImageRef}
+            src={heroData[(currentIndex + 1) % heroData.length].image}
+            alt={heroData[(currentIndex + 1) % heroData.length].alt}
+            fill
+            sizes="(max-width: 768px) 200vw, 100vw"
+            quality={90}
+            className="object-cover opacity-0"
+          />
+        </div>
         {/* Blue gradient overlay for better text readability and brand consistency */}
         <div className="absolute inset-0 bg-gradient-to-br from-sky-600/60 via-blue-500/50 to-blue-600/40"></div>
       </div>
